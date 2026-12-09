@@ -1,0 +1,1120 @@
+{
+  "paquet": "base",
+  "version": 1,
+  "cartes": [
+    {
+      "id": "L0001",
+      "type": "lieu",
+      "nom": "Terrier moussu",
+      "biomes": [
+        "sous_bois"
+      ],
+      "capacite": "petit",
+      "cout_pieces": 1,
+      "nid": 1,
+      "reserve_oeufs": 3,
+      "points": 0,
+      "bonus_pose": [
+        {
+          "type": "gagner",
+          "ressource": "herbe",
+          "quantite": 1
+        }
+      ],
+      "effets": [],
+      "exemplaires": 3
+    },
+    {
+      "id": "L0002",
+      "type": "lieu",
+      "nom": "Souche creuse",
+      "biomes": [
+        "sous_bois"
+      ],
+      "capacite": "moyen",
+      "cout_pieces": 2,
+      "nid": 1,
+      "reserve_oeufs": 4,
+      "points": 1,
+      "bonus_pose": [
+        {
+          "type": "piocher",
+          "quantite": 1
+        }
+      ],
+      "effets": [],
+      "exemplaires": 3
+    },
+    {
+      "id": "L0003",
+      "type": "lieu",
+      "nom": "Berge de galets",
+      "biomes": [
+        "riviere"
+      ],
+      "capacite": "petit",
+      "cout_pieces": 1,
+      "nid": 2,
+      "reserve_oeufs": 4,
+      "points": 0,
+      "bonus_pose": [],
+      "effets": [],
+      "exemplaires": 3
+    },
+    {
+      "id": "L0004",
+      "type": "lieu",
+      "nom": "Hutte de branches",
+      "biomes": [
+        "riviere",
+        "sous_bois"
+      ],
+      "capacite": "moyen",
+      "cout_pieces": 3,
+      "nid": 1,
+      "reserve_oeufs": 5,
+      "points": 2,
+      "bonus_pose": [
+        {
+          "type": "gagner",
+          "ressource": "lait",
+          "quantite": 1
+        }
+      ],
+      "effets": [],
+      "exemplaires": 3
+    },
+    {
+      "id": "L0005",
+      "type": "lieu",
+      "nom": "Corniche venteuse",
+      "biomes": [
+        "falaise"
+      ],
+      "capacite": "moyen",
+      "cout_pieces": 2,
+      "nid": 0,
+      "reserve_oeufs": 2,
+      "points": 2,
+      "bonus_pose": [
+        {
+          "type": "gagner_pieces",
+          "quantite": 1
+        }
+      ],
+      "effets": [],
+      "exemplaires": 3
+    },
+    {
+      "id": "L0006",
+      "type": "lieu",
+      "nom": "Grotte aux échos",
+      "biomes": [
+        "falaise"
+      ],
+      "capacite": "grand",
+      "cout_pieces": 4,
+      "nid": 1,
+      "reserve_oeufs": 6,
+      "points": 3,
+      "bonus_pose": [],
+      "effets": [
+        {
+          "declencheur": "fin_de_partie",
+          "actions": [
+            {
+              "type": "points_par",
+              "quoi": "animal_tag",
+              "tag": "nocturne",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "exemplaires": 2
+    },
+    {
+      "id": "L0007",
+      "type": "lieu",
+      "nom": "Nid de ronces",
+      "biomes": [
+        "sous_bois"
+      ],
+      "capacite": "petit",
+      "cout_pieces": 0,
+      "nid": 1,
+      "reserve_oeufs": 2,
+      "points": 0,
+      "bonus_pose": [],
+      "effets": [],
+      "exemplaires": 3
+    },
+    {
+      "id": "L0008",
+      "type": "lieu",
+      "nom": "Roselière",
+      "biomes": [
+        "riviere"
+      ],
+      "capacite": "moyen",
+      "cout_pieces": 2,
+      "nid": 1,
+      "reserve_oeufs": 4,
+      "points": 1,
+      "bonus_pose": [
+        {
+          "type": "gagner",
+          "ressource": "herbe",
+          "quantite": 1
+        }
+      ],
+      "effets": [],
+      "exemplaires": 3
+    },
+    {
+      "id": "L0009",
+      "type": "lieu",
+      "nom": "Saillie rocheuse",
+      "biomes": [
+        "falaise"
+      ],
+      "capacite": "petit",
+      "cout_pieces": 1,
+      "nid": 1,
+      "reserve_oeufs": 3,
+      "points": 0,
+      "bonus_pose": [],
+      "effets": [],
+      "exemplaires": 3
+    },
+    {
+      "id": "L0010",
+      "type": "lieu",
+      "nom": "Vieux chêne",
+      "biomes": [
+        "sous_bois",
+        "falaise"
+      ],
+      "capacite": "grand",
+      "cout_pieces": 4,
+      "nid": 2,
+      "reserve_oeufs": 6,
+      "points": 3,
+      "bonus_pose": [
+        {
+          "type": "piocher",
+          "quantite": 1
+        }
+      ],
+      "effets": [],
+      "exemplaires": 2
+    },
+    {
+      "id": "L0011",
+      "type": "lieu",
+      "nom": "Étang dormant",
+      "biomes": [
+        "riviere"
+      ],
+      "capacite": "grand",
+      "cout_pieces": 4,
+      "nid": 1,
+      "reserve_oeufs": 6,
+      "points": 3,
+      "bonus_pose": [
+        {
+          "type": "gagner",
+          "ressource": "lait",
+          "quantite": 1
+        }
+      ],
+      "effets": [
+        {
+          "declencheur": "fin_de_partie",
+          "actions": [
+            {
+              "type": "points_par",
+              "quoi": "animal_tag",
+              "tag": "aquatique",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "exemplaires": 2
+    },
+    {
+      "id": "L0012",
+      "type": "lieu",
+      "nom": "Clairière fleurie",
+      "biomes": [
+        "sous_bois",
+        "riviere"
+      ],
+      "capacite": "petit",
+      "cout_pieces": 1,
+      "nid": 2,
+      "reserve_oeufs": 4,
+      "points": 1,
+      "bonus_pose": [],
+      "effets": [],
+      "exemplaires": 2
+    },
+    {
+      "id": "A0001",
+      "type": "animal",
+      "nom": "Hérisson glaneur",
+      "biomes": [
+        "sous_bois"
+      ],
+      "taille": "petit",
+      "cout": {
+        "baies": 1
+      },
+      "points": 2,
+      "tags": [
+        "nocturne"
+      ],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "baies",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0002",
+      "type": "animal",
+      "nom": "Blaireau bâtisseur",
+      "biomes": [
+        "sous_bois"
+      ],
+      "taille": "moyen",
+      "cout": {
+        "viande": 1,
+        "baies": 1
+      },
+      "points": 4,
+      "tags": [
+        "nocturne"
+      ],
+      "effets": [
+        {
+          "declencheur": "a_l_arrivee",
+          "actions": [
+            {
+              "type": "gagner_pieces",
+              "quantite": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0003",
+      "type": "animal",
+      "nom": "Chouette des souches",
+      "biomes": [
+        "sous_bois",
+        "falaise"
+      ],
+      "taille": "petit",
+      "cout": {
+        "viande": 1
+      },
+      "points": 3,
+      "tags": [
+        "nocturne",
+        "volant"
+      ],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "optionnel": true,
+          "actions": [
+            {
+              "type": "defausser",
+              "quantite": 1
+            },
+            {
+              "type": "pondre",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0004",
+      "type": "animal",
+      "nom": "Loutre joueuse",
+      "biomes": [
+        "riviere"
+      ],
+      "taille": "petit",
+      "cout": {
+        "lait": 1
+      },
+      "points": 2,
+      "tags": [
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "quand_je_fourrage",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "lait",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0005",
+      "type": "animal",
+      "nom": "Castor ingénieux",
+      "biomes": [
+        "riviere"
+      ],
+      "taille": "moyen",
+      "cout": {
+        "herbe": 1,
+        "baies": 1
+      },
+      "points": 4,
+      "tags": [
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "gagner_pieces",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0006",
+      "type": "animal",
+      "nom": "Héron patient",
+      "biomes": [
+        "riviere"
+      ],
+      "taille": "moyen",
+      "cout": {
+        "viande": 1,
+        "lait": 1
+      },
+      "points": 5,
+      "tags": [
+        "volant",
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "fin_de_saison",
+          "condition": {
+            "type": "position",
+            "valeur": "derniere"
+          },
+          "actions": [
+            {
+              "type": "pondre",
+              "quantite": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0007",
+      "type": "animal",
+      "nom": "Bouquetin hardi",
+      "biomes": [
+        "falaise"
+      ],
+      "taille": "moyen",
+      "cout": {
+        "herbe": 2
+      },
+      "points": 4,
+      "tags": [],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "piocher",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0008",
+      "type": "animal",
+      "nom": "Lynx des crêtes",
+      "biomes": [
+        "falaise",
+        "sous_bois"
+      ],
+      "taille": "moyen",
+      "cout": {
+        "viande": 2
+      },
+      "points": 6,
+      "tags": [
+        "nocturne"
+      ],
+      "effets": [
+        {
+          "declencheur": "quand_adversaire_accueille",
+          "condition": {
+            "type": "a_tag_dans_territoire",
+            "tag": "nocturne",
+            "min": 2
+          },
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "viande",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0009",
+      "type": "animal",
+      "nom": "Aigle des cimes",
+      "biomes": [
+        "falaise"
+      ],
+      "taille": "grand",
+      "cout": {
+        "viande": 2,
+        "lait": 1
+      },
+      "points": 8,
+      "tags": [
+        "volant"
+      ],
+      "effets": [
+        {
+          "declencheur": "a_l_arrivee",
+          "actions": [
+            {
+              "type": "gagner_aventurier",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0010",
+      "type": "animal",
+      "nom": "Ours des grottes",
+      "biomes": [
+        "falaise",
+        "sous_bois"
+      ],
+      "taille": "grand",
+      "cout": {
+        "viande": 1,
+        "baies": 2,
+        "lait": 1
+      },
+      "points": 9,
+      "tags": [],
+      "effets": [
+        {
+          "declencheur": "fin_de_partie",
+          "actions": [
+            {
+              "type": "points_par",
+              "quoi": "lieu_biome",
+              "biome": "falaise",
+              "points": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0011",
+      "type": "animal",
+      "nom": "Martin-pêcheur",
+      "biomes": [
+        "riviere"
+      ],
+      "taille": "petit",
+      "cout": {
+        "viande": 1
+      },
+      "points": 3,
+      "tags": [
+        "volant",
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "activer_voisin",
+              "direction": "gauche"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0012",
+      "type": "animal",
+      "nom": "Salamandre des sources",
+      "biomes": [
+        "riviere",
+        "falaise"
+      ],
+      "taille": "petit",
+      "cout": {
+        "lait": 1
+      },
+      "points": 2,
+      "tags": [
+        "nocturne",
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "fin_de_saison",
+          "actions": [
+            {
+              "type": "donner_a_tous",
+              "ressource": "lait",
+              "quantite": 1
+            },
+            {
+              "type": "pondre",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0013",
+      "type": "animal",
+      "nom": "Écureuil fouineur",
+      "biomes": [
+        "sous_bois"
+      ],
+      "taille": "petit",
+      "cout": {
+        "baies": 1
+      },
+      "points": 2,
+      "tags": [],
+      "effets": [
+        {
+          "declencheur": "a_l_arrivee",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "baies",
+              "quantite": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0014",
+      "type": "animal",
+      "nom": "Cerf majestueux",
+      "biomes": [
+        "sous_bois"
+      ],
+      "taille": "grand",
+      "cout": {
+        "herbe": 3
+      },
+      "points": 8,
+      "tags": [],
+      "effets": [
+        {
+          "declencheur": "fin_de_saison",
+          "actions": [
+            {
+              "type": "pondre",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0015",
+      "type": "animal",
+      "nom": "Renard rusé",
+      "biomes": [
+        "sous_bois",
+        "falaise"
+      ],
+      "taille": "moyen",
+      "cout": {
+        "viande": 1,
+        "baies": 1
+      },
+      "points": 4,
+      "tags": [
+        "nocturne"
+      ],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "optionnel": true,
+          "actions": [
+            {
+              "type": "payer",
+              "ressource": "baies",
+              "quantite": 1
+            },
+            {
+              "type": "gagner_pieces",
+              "quantite": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0016",
+      "type": "animal",
+      "nom": "Grenouille chanteuse",
+      "biomes": [
+        "riviere"
+      ],
+      "taille": "petit",
+      "cout": {
+        "herbe": 1
+      },
+      "points": 1,
+      "tags": [
+        "aquatique",
+        "nocturne"
+      ],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "pondre",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0017",
+      "type": "animal",
+      "nom": "Ragondin glouton",
+      "biomes": [
+        "riviere"
+      ],
+      "taille": "moyen",
+      "cout": {
+        "herbe": 2
+      },
+      "points": 3,
+      "tags": [
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "quand_je_fourrage",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "herbe",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0018",
+      "type": "animal",
+      "nom": "Brochet vorace",
+      "biomes": [
+        "riviere"
+      ],
+      "taille": "grand",
+      "cout": {
+        "viande": 2,
+        "lait": 1
+      },
+      "points": 7,
+      "tags": [
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "fin_de_partie",
+          "actions": [
+            {
+              "type": "points_par",
+              "quoi": "animal_taille",
+              "taille": "petit",
+              "points": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0019",
+      "type": "animal",
+      "nom": "Marmotte guetteuse",
+      "biomes": [
+        "falaise"
+      ],
+      "taille": "petit",
+      "cout": {
+        "herbe": 1
+      },
+      "points": 2,
+      "tags": [],
+      "effets": [
+        {
+          "declencheur": "fin_de_saison",
+          "condition": {
+            "type": "nb_animaux_biome",
+            "biome": "falaise",
+            "min": 3
+          },
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "cristal",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0020",
+      "type": "animal",
+      "nom": "Chamois agile",
+      "biomes": [
+        "falaise"
+      ],
+      "taille": "moyen",
+      "cout": {
+        "herbe": 1,
+        "lait": 1
+      },
+      "points": 4,
+      "tags": [],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "activer_voisin",
+              "direction": "gauche"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0021",
+      "type": "animal",
+      "nom": "Vautour patient",
+      "biomes": [
+        "falaise"
+      ],
+      "taille": "grand",
+      "cout": {
+        "viande": 3
+      },
+      "points": 8,
+      "tags": [
+        "volant"
+      ],
+      "effets": [
+        {
+          "declencheur": "quand_adversaire_accueille",
+          "actions": [
+            {
+              "type": "gagner_pieces",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0022",
+      "type": "animal",
+      "nom": "Chauve-souris des grottes",
+      "biomes": [
+        "falaise",
+        "sous_bois"
+      ],
+      "taille": "petit",
+      "cout": {
+        "baies": 1
+      },
+      "points": 2,
+      "tags": [
+        "nocturne",
+        "volant"
+      ],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "piocher",
+              "quantite": 1
+            },
+            {
+              "type": "defausser",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0023",
+      "type": "animal",
+      "nom": "Hibou grand-duc",
+      "biomes": [
+        "sous_bois",
+        "falaise"
+      ],
+      "taille": "moyen",
+      "cout": {
+        "viande": 2
+      },
+      "points": 5,
+      "tags": [
+        "nocturne",
+        "volant"
+      ],
+      "effets": [
+        {
+          "declencheur": "fin_de_partie",
+          "actions": [
+            {
+              "type": "points_par",
+              "quoi": "animal_tag",
+              "tag": "nocturne",
+              "points": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0024",
+      "type": "animal",
+      "nom": "Libellule",
+      "biomes": [
+        "riviere",
+        "sous_bois"
+      ],
+      "taille": "petit",
+      "cout": {
+        "herbe": 1
+      },
+      "points": 1,
+      "tags": [
+        "volant",
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "a_l_arrivee",
+          "actions": [
+            {
+              "type": "prendre_garde_manger",
+              "quantite": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A0025",
+      "type": "animal",
+      "nom": "Louveteau",
+      "biomes": [
+        "sous_bois",
+        "falaise"
+      ],
+      "taille": "bebe",
+      "cout": {
+        "viande": 1
+      },
+      "points": 1,
+      "tags": [
+        "nocturne"
+      ],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "viande",
+              "quantite": 1
+            }
+          ]
+        }
+      ],
+      "speciale": {
+        "actions": [
+          {
+            "type": "gagner_aventurier",
+            "quantite": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "A0026",
+      "type": "animal",
+      "nom": "Faon tacheté",
+      "biomes": [
+        "sous_bois"
+      ],
+      "taille": "bebe",
+      "cout": {
+        "herbe": 1
+      },
+      "points": 1,
+      "tags": [],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "herbe",
+              "quantite": 1
+            }
+          ]
+        }
+      ],
+      "speciale": {
+        "actions": [
+          {
+            "type": "piocher",
+            "quantite": 2
+          },
+          {
+            "type": "gagner",
+            "ressource": "cristal",
+            "quantite": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "A0027",
+      "type": "animal",
+      "nom": "Loutron",
+      "biomes": [
+        "riviere"
+      ],
+      "taille": "bebe",
+      "cout": {
+        "lait": 1
+      },
+      "points": 1,
+      "tags": [
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "quand_je_fourrage",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "lait",
+              "quantite": 1
+            }
+          ]
+        }
+      ],
+      "speciale": {
+        "actions": [
+          {
+            "type": "gagner_pieces",
+            "quantite": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "A0028",
+      "type": "animal",
+      "nom": "Aiglon",
+      "biomes": [
+        "falaise"
+      ],
+      "taille": "bebe",
+      "cout": {
+        "viande": 1
+      },
+      "points": 2,
+      "tags": [
+        "volant"
+      ],
+      "effets": [
+        {
+          "declencheur": "fin_de_saison",
+          "actions": [
+            {
+              "type": "gagner_pieces",
+              "quantite": 1
+            }
+          ]
+        }
+      ],
+      "speciale": {
+        "actions": [
+          {
+            "type": "points_par",
+            "quoi": "animal_tag",
+            "tag": "volant",
+            "points": 2
+          }
+        ]
+      }
+    }
+  ]
+}

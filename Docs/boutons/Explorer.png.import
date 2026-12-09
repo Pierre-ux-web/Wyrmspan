@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ccntcmnbxmlwd"
-path="res://.godot/imported/Explorer.png-85d5754cfac333c83b08704ed028e17b.ctex"
+path="res://.godot/imported/Explorer.png-48f5c9fafb2c754c0f76692e1c628148.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Pictures/Plateaux/Buttons/Explorer.png"
-dest_files=["res://.godot/imported/Explorer.png-85d5754cfac333c83b08704ed028e17b.ctex"]
+source_file="res://Docs/boutons/Explorer.png"
+dest_files=["res://.godot/imported/Explorer.png-48f5c9fafb2c754c0f76692e1c628148.ctex"]
 
 [params]
 

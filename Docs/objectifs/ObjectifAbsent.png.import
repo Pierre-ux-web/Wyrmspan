@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bn65tfw63lgua"
-path="res://.godot/imported/ObjectifAbsent.png-a198b897f70ac336d44c60259f433528.ctex"
+path="res://.godot/imported/ObjectifAbsent.png-c319f8c084141c2f892e5cfb2c770a16.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Pictures/Objectifs/ObjectifAbsent.png"
-dest_files=["res://.godot/imported/ObjectifAbsent.png-a198b897f70ac336d44c60259f433528.ctex"]
+source_file="res://Docs/objectifs/ObjectifAbsent.png"
+dest_files=["res://.godot/imported/ObjectifAbsent.png-c319f8c084141c2f892e5cfb2c770a16.ctex"]
 
 [params]
 
