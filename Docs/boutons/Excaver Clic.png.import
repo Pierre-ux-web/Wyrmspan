@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwjpgg2hyhog5"
-path="res://.godot/imported/Excaver Clic.png-8e3c43433337fb608568aa7d594db789.ctex"
+path="res://.godot/imported/Excaver Clic.png-ac0061a99480a78f5972575a13f53990.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Pictures/Plateaux/Buttons/Excaver Clic.png"
-dest_files=["res://.godot/imported/Excaver Clic.png-8e3c43433337fb608568aa7d594db789.ctex"]
+source_file="res://Docs/boutons/Excaver Clic.png"
+dest_files=["res://.godot/imported/Excaver Clic.png-ac0061a99480a78f5972575a13f53990.ctex"]
 
 [params]
 

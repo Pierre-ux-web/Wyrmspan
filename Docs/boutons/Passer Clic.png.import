@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://v6u2nth0dkkq"
-path="res://.godot/imported/Passer Clic.png-bcb7d40613e5e266f20733f7c1ca1793.ctex"
+path="res://.godot/imported/Passer Clic.png-6d1c937f6c3585850be5d0e2c16920cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Pictures/Plateaux/Buttons/Passer Clic.png"
-dest_files=["res://.godot/imported/Passer Clic.png-bcb7d40613e5e266f20733f7c1ca1793.ctex"]
+source_file="res://Docs/boutons/Passer Clic.png"
+dest_files=["res://.godot/imported/Passer Clic.png-6d1c937f6c3585850be5d0e2c16920cd.ctex"]
 
 [params]
 

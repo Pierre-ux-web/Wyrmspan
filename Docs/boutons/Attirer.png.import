@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://coiao1ym6ai5s"
-path="res://.godot/imported/Attirer.png-0439dba0c38a02a4c0bb6b4a130ffd82.ctex"
+path="res://.godot/imported/Attirer.png-f00771ba74630ff52dd098226d7ec1b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Pictures/Plateaux/Buttons/Attirer.png"
-dest_files=["res://.godot/imported/Attirer.png-0439dba0c38a02a4c0bb6b4a130ffd82.ctex"]
+source_file="res://Docs/boutons/Attirer.png"
+dest_files=["res://.godot/imported/Attirer.png-f00771ba74630ff52dd098226d7ec1b7.ctex"]
 
 [params]
 

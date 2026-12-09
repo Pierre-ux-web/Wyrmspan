@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://r044yex3meg4"
-path="res://.godot/imported/Explorer Clic.png-f57df0c57654e0ecca60348a53335076.ctex"
+path="res://.godot/imported/Explorer Clic.png-558da584059a3bdf16b1d115cb0d1074.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Pictures/Plateaux/Buttons/Explorer Clic.png"
-dest_files=["res://.godot/imported/Explorer Clic.png-f57df0c57654e0ecca60348a53335076.ctex"]
+source_file="res://Docs/boutons/Explorer Clic.png"
+dest_files=["res://.godot/imported/Explorer Clic.png-558da584059a3bdf16b1d115cb0d1074.ctex"]
 
 [params]
 
