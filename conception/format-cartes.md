@@ -17,7 +17,7 @@ Les paquets sont des fichiers `*.json` : le paquet de base est livré avec le je
 | `effets` | liste d'effets (voir plus bas) | |
 
 ## Champs propres
-- **Animal** : `taille` (`petit`, `moyen`, `grand`), `cout` (ex. `{"lait": 1, "baies": 1}`).
+- **Animal** : `taille` (`petit`, `moyen`, `grand`), `cout` (ex. `{"lait": 1, "baies": 1}`). Nourritures possibles : `viande`, `lait`, `baies`, `herbe` (et `cristal`, joker).
 - **Lieu de vie** : `capacite` (taille max accueillie), `cout_pieces`, `nid` (0–2), `reserve_oeufs`, `bonus_pose` (liste d'actions).
 
 ## Effets

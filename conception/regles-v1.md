@@ -7,9 +7,9 @@
 
 | Élément | Rôle | Visuel existant réutilisable |
 |---|---|---|
-| Nourritures : Viande, Lait, Baies | Coût des Animaux | Viande.png, Lait.png, (Baies à dessiner) |
+| Nourritures : Viande, Lait, Baies, Herbe | Coût des Animaux | Viande.png, Lait.png, (Baies et Herbe à dessiner) |
 | Cristal | Joker : remplace n'importe quelle nourriture | Crystal.png |
-| Pièces | Coût des Lieux de vie | Piece1/2.png, Or.png |
+| Pièces | Coût des Lieux de vie | Piece1/2.png |
 | Œufs | Points de fin de partie, monnaie de certains pouvoirs | Oeuf1-6.png |
 | Aventuriers | Ouvriers posés sur le plateau d'actions | Aventurier1-4.png |
 | Cartes Animal / Lieu de vie | Le cœur du jeu (centaines à terme) | Carte Caverne.png comme base de gabarit |
