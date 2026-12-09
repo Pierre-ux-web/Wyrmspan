@@ -29,7 +29,7 @@ func _lancer() -> void:
 	root.add_child(ed)
 	for i in 3:
 		await process_frame
-	ed._ouvrir(cartes.paquets[0].cartes[13])
+	ed._ouvrir(cartes.paquets[0].cartes.filter(func(c): return c.id == "A0026")[0])
 	for i in 5:
 		await process_frame
 	root.get_viewport().get_texture().get_image().save_png("/tmp/editeur.png")

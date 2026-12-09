@@ -328,7 +328,14 @@ func _construire_formulaire() -> void:
 	if c.type == "animal":
 		formulaire.add_child(_ligne("Taille", _menu(Regles.TAILLES, c.get("taille", "petit"), func(v):
 			c.taille = v
-			_marquer())))
+			_marquer()
+			_construire_formulaire())))
+		if c.get("taille") == "bebe":
+			if not c.has("speciale"):
+				c.speciale = {"actions": []}
+			formulaire.add_child(Style.label("Capacité spéciale (au 3e déclenchement, une seule fois)", 15, Style.OR))
+			formulaire.add_child(Style.label("Un Bébé n'a jamais d'œufs sur son Lieu de vie.", 12, Color(1, 1, 1, 0.7)))
+			formulaire.add_child(_liste_actions(c.speciale.actions))
 		var hc := HFlowContainer.new()
 		for r in Regles.RESSOURCES:
 			var bloc := HBoxContainer.new()
@@ -344,7 +351,7 @@ func _construire_formulaire() -> void:
 			hc.add_child(bloc)
 		formulaire.add_child(_ligne("Coût", hc))
 	else:
-		formulaire.add_child(_ligne("Capacité", _menu(Regles.TAILLES, c.get("capacite", "petit"), func(v):
+		formulaire.add_child(_ligne("Capacité", _menu(Regles.CAPACITES, c.get("capacite", "petit"), func(v):
 			c.capacite = v
 			_marquer())))
 		formulaire.add_child(_ligne("Coût en pièces", _entier(int(c.get("cout_pieces", 0)), func(v):

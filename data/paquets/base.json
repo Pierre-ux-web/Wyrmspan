@@ -966,6 +966,155 @@
           ]
         }
       ]
+    },
+    {
+      "id": "A0025",
+      "type": "animal",
+      "nom": "Louveteau",
+      "biomes": [
+        "sous_bois",
+        "falaise"
+      ],
+      "taille": "bebe",
+      "cout": {
+        "viande": 1
+      },
+      "points": 1,
+      "tags": [
+        "nocturne"
+      ],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "viande",
+              "quantite": 1
+            }
+          ]
+        }
+      ],
+      "speciale": {
+        "actions": [
+          {
+            "type": "gagner_aventurier",
+            "quantite": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "A0026",
+      "type": "animal",
+      "nom": "Faon tacheté",
+      "biomes": [
+        "sous_bois"
+      ],
+      "taille": "bebe",
+      "cout": {
+        "herbe": 1
+      },
+      "points": 1,
+      "tags": [],
+      "effets": [
+        {
+          "declencheur": "en_parcourant",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "herbe",
+              "quantite": 1
+            }
+          ]
+        }
+      ],
+      "speciale": {
+        "actions": [
+          {
+            "type": "piocher",
+            "quantite": 2
+          },
+          {
+            "type": "gagner",
+            "ressource": "cristal",
+            "quantite": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "A0027",
+      "type": "animal",
+      "nom": "Loutron",
+      "biomes": [
+        "riviere"
+      ],
+      "taille": "bebe",
+      "cout": {
+        "lait": 1
+      },
+      "points": 1,
+      "tags": [
+        "aquatique"
+      ],
+      "effets": [
+        {
+          "declencheur": "quand_je_fourrage",
+          "actions": [
+            {
+              "type": "gagner",
+              "ressource": "lait",
+              "quantite": 1
+            }
+          ]
+        }
+      ],
+      "speciale": {
+        "actions": [
+          {
+            "type": "gagner_pieces",
+            "quantite": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "A0028",
+      "type": "animal",
+      "nom": "Aiglon",
+      "biomes": [
+        "falaise"
+      ],
+      "taille": "bebe",
+      "cout": {
+        "viande": 1
+      },
+      "points": 2,
+      "tags": [
+        "volant"
+      ],
+      "effets": [
+        {
+          "declencheur": "fin_de_saison",
+          "actions": [
+            {
+              "type": "gagner_pieces",
+              "quantite": 1
+            }
+          ]
+        }
+      ],
+      "speciale": {
+        "actions": [
+          {
+            "type": "points_par",
+            "quoi": "animal_tag",
+            "tag": "volant",
+            "points": 2
+          }
+        ]
+      }
     }
   ]
 }

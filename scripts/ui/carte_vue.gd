@@ -89,6 +89,11 @@ func construire() -> void:
 		textes.append("Bonus de pose : " + ", ".join(acts) + ".")
 	for e in c.get("effets", []):
 		textes.append(Regles.decrire_effet(e))
+	if c.get("taille") == "bebe":
+		var sp := Regles.decrire_speciale(c)
+		if sp != "":
+			textes.append(sp)
+		textes.append("Pas d'œufs.")
 	var tags: Array = c.get("tags", [])
 	if not tags.is_empty():
 		textes.append("[" + ", ".join(tags) + "]")

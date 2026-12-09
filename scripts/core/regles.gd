@@ -6,12 +6,16 @@ class_name Regles
 const NOURRITURES := ["viande", "lait", "baies", "herbe"]
 const RESSOURCES := ["viande", "lait", "baies", "herbe", "cristal"]
 const BIOMES := ["sous_bois", "riviere", "falaise"]
-const TAILLES := ["petit", "moyen", "grand"]
+const TAILLES := ["bebe", "petit", "moyen", "grand"]
+## Un Lieu de vie accueille au moins les Petits (et donc les Bébés).
+const CAPACITES := ["petit", "moyen", "grand"]
+## Un Bébé déclenche sa capacité spéciale à la 3e activation de ses effets.
+const DECLENCHEMENTS_SPECIALE := 3
 
 const NOMS := {
 	"viande": "Viande", "lait": "Lait", "baies": "Baies", "herbe": "Herbe", "cristal": "Cristal",
 	"sous_bois": "Sous-bois", "riviere": "Rivière", "falaise": "Falaise",
-	"petit": "Petit", "moyen": "Moyen", "grand": "Grand",
+	"bebe": "Bébé", "petit": "Petit", "moyen": "Moyen", "grand": "Grand",
 	"animal": "Animal", "lieu": "Lieu de vie",
 	"fourrager": "Fourrager", "amenager": "Aménager", "accueillir": "Accueillir",
 	"parcourir": "Parcourir", "recruter": "Recruter", "passer": "Passer",
@@ -167,6 +171,16 @@ static func decrire_condition(c: Dictionary) -> String:
 	if def == null:
 		return ""
 	return formater(def.texte, c)
+
+
+## Texte de la capacité spéciale d'un Bébé.
+static func decrire_speciale(c: Dictionary) -> String:
+	var morceaux: Array[String] = []
+	for a in c.get("speciale", {}).get("actions", []):
+		morceaux.append(decrire_action(a))
+	if morceaux.is_empty():
+		return ""
+	return "3e déclenchement : %s (une seule fois)." % ", puis ".join(morceaux)
 
 
 static func decrire_effet(e: Dictionary) -> String:

@@ -295,6 +295,7 @@ func _faire_accueillir(ji: int, a: Dictionary) -> void:
 	payer(j, c.get("cout", {}))
 	j.main.erase(a.carte)
 	j.territoire[a.biome][int(a.index)].animal = a.carte
+	j.territoire[a.biome][int(a.index)].declenchements = 0
 	_log("%s accueille %s en %s." % [j.nom, c.nom, Regles.nom(a.biome)])
 	for e in c.get("effets", []):
 		if e.get("declencheur") == "a_l_arrivee":
@@ -416,6 +417,9 @@ func _traiter_file() -> void:
 			_demander(e.joueur, "oui_non", "%s — %s Le faire ?" % [carte(e.carte).get("nom", ""), Regles.decrire_effet(effet)],
 				[{"valeur": true, "libelle": "Oui"}, {"valeur": false, "libelle": "Non"}])
 			return
+	if not e.get("compte_fait", false):
+		e.compte_fait = true
+		_compter_declenchement(e)
 	var actions: Array = effet.get("actions", [])
 	if e.etape >= actions.size():
 		etat.file.pop_front()
@@ -424,6 +428,28 @@ func _traiter_file() -> void:
 	if fini:
 		e.etape += 1
 		e.compte = 0
+
+
+## Compte les activations d'un Bébé ; à la 3e, sa capacité spéciale s'empile juste après.
+func _compter_declenchement(e: Dictionary) -> void:
+	if e.get("speciale", false) or e.carte == "" or e.index < 0:
+		return
+	var place: Dictionary = joueur(e.joueur).territoire[e.biome][e.index]
+	if place.animal != e.carte:
+		return
+	var c := carte(e.carte)
+	if c.get("taille") != "bebe":
+		return
+	place.declenchements = int(place.get("declenchements", 0)) + 1
+	var actions: Array = c.get("speciale", {}).get("actions", [])
+	if place.declenchements == Regles.DECLENCHEMENTS_SPECIALE and not actions.is_empty():
+		_log("%s déclenche sa capacité spéciale !" % c.get("nom", ""))
+		_empiler(e.joueur, e.carte, e.biome, e.index, {"declencheur": "speciale", "actions": actions}, true)
+		etat.file[1].speciale = true
+
+
+func est_bebe(place: Dictionary) -> bool:
+	return place.get("animal", "") != "" and carte(place.animal).get("taille") == "bebe"
 
 
 func _effet_faisable(j: Dictionary, effet: Dictionary) -> bool:
@@ -459,7 +485,7 @@ func _executer(e: Dictionary, a: Dictionary) -> bool:
 			for k in etat.joueurs:
 				k.ressources[a.ressource] = k.ressources.get(a.ressource, 0) + q
 		"pondre":
-			if e.index >= 0:
+			if e.index >= 0 and not est_bebe(j.territoire[e.biome][e.index]):
 				var place: Dictionary = j.territoire[e.biome][e.index]
 				var maxi := int(carte(place.lieu).get("reserve_oeufs", 0))
 				place.oeufs = mini(maxi, place.oeufs + q)
@@ -695,7 +721,7 @@ func _fin_saison() -> void:
 	for j in etat.joueurs:
 		for b in Regles.BIOMES:
 			for p in j.territoire[b]:
-				if p.animal != "":
+				if p.animal != "" and not est_bebe(p):
 					var l := carte(p.lieu)
 					p.oeufs = mini(int(l.get("reserve_oeufs", 0)), p.oeufs + int(l.get("nid", 0)))
 	var o := Regles.objectif(etat.objectifs[s])

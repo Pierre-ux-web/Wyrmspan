@@ -371,8 +371,16 @@ func _case(vu: int, b: String, i: int, place: Dictionary, interactif: bool, sel:
 		nl.clip_text = true
 		nl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		bas.add_child(nl)
-	bas.add_child(Style.compteur("oeufs", place.oeufs, 16))
-	bas.add_child(Style.label("/%d" % int(lieu.get("reserve_oeufs", 0)), 10, Color(1, 1, 1, 0.6)))
+	if moteur.est_bebe(place):
+		var n := int(place.get("declenchements", 0))
+		var lb := Style.label("Bébé %d/%d" % [mini(n, Regles.DECLENCHEMENTS_SPECIALE), Regles.DECLENCHEMENTS_SPECIALE], 11,
+			Style.OR if n >= Regles.DECLENCHEMENTS_SPECIALE else Color("b8e994"))
+		lb.tooltip_text = "Déclenchements de sa capacité principale. Au 3e, sa capacité spéciale s'active."
+		lb.mouse_filter = Control.MOUSE_FILTER_PASS
+		bas.add_child(lb)
+	else:
+		bas.add_child(Style.compteur("oeufs", place.oeufs, 16))
+		bas.add_child(Style.label("/%d" % int(lieu.get("reserve_oeufs", 0)), 10, Color(1, 1, 1, 0.6)))
 	v.add_child(bas)
 	return v
 

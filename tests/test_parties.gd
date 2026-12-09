@@ -10,6 +10,7 @@ func _initialize() -> void:
 	var erreurs := 0
 	var nb_parties := 200
 	var totaux: Array = []
+	var speciales := 0
 	for g in nb_parties:
 		var m := Moteur.new()
 		var n := 2 + g % 3
@@ -45,6 +46,15 @@ func _initialize() -> void:
 		if not m.est_finie():
 			printerr("Partie %d non terminée après %d coups" % [g, coups])
 			erreurs += 1
+		# Bébés : jamais d'œufs ; capacité spéciale au plus une fois.
+		for j in m.etat.joueurs:
+			for b in Regles.BIOMES:
+				for p in j.territoire[b]:
+					if m.est_bebe(p) and p.oeufs > 0:
+						printerr("Partie %d : un Bébé a des œufs" % g); erreurs += 1
+		for ligne in m.etat.journal:
+			if "capacité spéciale" in ligne:
+				speciales += 1
 		# Sauvegarde / rechargement.
 		var copie = str_to_var(var_to_str(m.etat))
 		var m2 := Moteur.new()
@@ -54,5 +64,8 @@ func _initialize() -> void:
 			if m2.score(i).total != m.score(i).total:
 				printerr("Partie %d : score différent après rechargement" % g); erreurs += 1
 	totaux.sort()
+	print("Capacités spéciales de Bébés déclenchées : %d" % speciales)
+	if speciales == 0:
+		printerr("Aucune capacité spéciale déclenchée"); erreurs += 1
 	print("Parties : %d, erreurs : %d, score min %d / médian %d / max %d" % [nb_parties, erreurs, totaux[0], totaux[totaux.size() / 2], totaux[-1]])
 	quit(1 if erreurs > 0 else 0)

@@ -17,7 +17,7 @@ Les paquets sont des fichiers `*.json` : le paquet de base (`data/paquets/base.j
 | `effets` | liste d'effets (voir plus bas) | |
 
 ## Champs propres
-- **Animal** : `taille` (`petit`, `moyen`, `grand`), `cout` (ex. `{"lait": 1, "baies": 1}`). Nourritures possibles : `viande`, `lait`, `baies`, `herbe` (et `cristal`, joker).
+- **Animal** : `taille` (`bebe`, `petit`, `moyen`, `grand`), `cout` (ex. `{"lait": 1, "baies": 1}`). Nourritures possibles : `viande`, `lait`, `baies`, `herbe` (et `cristal`, joker).
 - **Lieu de vie** : `capacite` (taille max accueillie), `cout_pieces`, `nid` (0–2), `reserve_oeufs`, `bonus_pose` (liste d'actions).
 
 ## Effets
@@ -38,3 +38,5 @@ Les paquets sont des fichiers `*.json` : le paquet de base (`data/paquets/base.j
 Un seul principe pour l'éditeur : il propose ces listes dans des menus déroulants, et chaque nouvelle action ajoutée au moteur apparaît automatiquement dans l'éditeur.
 
 Champ supplémentaire `exemplaires` (1 à 10) : nombre de copies de la carte dans la pioche. Utile surtout pour les Lieux de vie.
+
+Champ `speciale` (Bébés uniquement) : `{"actions": [...]}`, la capacité spéciale jouée une fois, à la 3ᵉ activation des effets du Bébé.

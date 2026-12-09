@@ -26,7 +26,12 @@ Chaque joueur a 3 **biomes**, chacun avec 4 emplacements, remplis de gauche à d
 | Rivière | 2 pièces |
 | Falaise | Piocher 1 carte |
 
-Un emplacement doit d'abord recevoir un **Lieu de vie**, puis il peut accueillir **un Animal** dont la taille rentre dans la capacité du lieu (Petit ≤ Moyen ≤ Grand).
+Un emplacement doit d'abord recevoir un **Lieu de vie**, puis il peut accueillir **un Animal** dont la taille rentre dans la capacité du lieu (Bébé ≤ Petit ≤ Moyen ≤ Grand).
+
+### Les Bébés
+- Un Bébé entre dans n'importe quel Lieu de vie.
+- Un Bébé ne peut pas avoir d'enfant : son Lieu de vie ne reçoit jamais d'Œufs (ni à la nidification, ni par un effet).
+- Chaque Bébé a une **capacité spéciale**. Elle se déclenche une seule fois, juste après la **3ᵉ activation** de sa capacité principale (ses effets habituels, quel que soit leur déclencheur). Un effet optionnel refusé ou une condition non remplie ne compte pas.
 
 ## 3. Déroulement
 
